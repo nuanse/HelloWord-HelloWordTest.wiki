@@ -1,0 +1,10 @@
+public class HelloTest{
+   public void testDemo(){
+
+   }
+
+   public String getDemoName(String num){
+    return num;
+    }
+
+}
